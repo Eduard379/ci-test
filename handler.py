@@ -1,4 +1,4 @@
-def add(a, b:
+def add:
     return a + b
 
 if __name__ == "__main__":
